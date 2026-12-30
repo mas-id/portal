@@ -71,7 +71,6 @@ nav {
     font: 500 37px var(--serif);
     color: var(--gold2);
     line-height: 1;
-    border: 1px solid var(--gold);
     width: 46px;
     height: 46px;
     display: grid;
